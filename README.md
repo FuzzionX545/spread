@@ -80,7 +80,7 @@ Simulação **educacional** com dinheiro fictício e números simplificados. Nã
 
 ## 👤 Autor
 
-**João Victor Silveira** — fundador da [FuzzionX](https://fuzzionx.com), tecnologia financeira para ativos digitais. O SPREAD_ nasceu de estudar crédito e securitização; a FuzzionX leva a mesma ideia — fatiar e negociar ativos — para a blockchain.
+**João Victor Silveira** — fundador da [FuzzionX](https://fuzzionx.com), empresa de tecnologia. O SPREAD_ nasceu de estudar crédito e securitização; a FuzzionX leva a mesma ideia, emitir e negociar ativos, para a rede do Bitcoin.
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/joaovsilveira)
 - 📫 hello@fuzzionx.com

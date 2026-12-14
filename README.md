@@ -78,10 +78,4 @@ O jogo abre no navegador (endereço local exibido no terminal). Para gerar a ver
 
 Simulação **educacional** com dinheiro fictício e números simplificados. Não é recomendação de investimento, nem produto financeiro, nem retrata integralmente a regulação do mercado brasileiro.
 
-## 👤 Autor
-
-**João Victor Silveira** — fundador da [FuzzionX](https://fuzzionx.com), empresa de tecnologia. O SPREAD_ nasceu de estudar crédito e securitização; a FuzzionX leva a mesma ideia, emitir e negociar ativos, para a rede do Bitcoin.
-
-- 📫 hello@fuzzionx.com
-
 *Se o jogo te ensinou algo, deixa uma ⭐ no repositório!*
